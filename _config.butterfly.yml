@@ -1,0 +1,65 @@
+favicon: /img/favicon.png
+
+avatar:
+  img: /images/image2.png
+  effect: true
+
+background: /images/blog-bg-sunrise.png
+
+index_img: false
+default_top_img: false
+
+social:
+  fab fa-github: https://github.com/chenh735 || Github
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  card_author:
+    enable: true
+    description:
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/chenh735
+  card_announcement:
+    enable: true
+    content: 欢迎来到我的博客！这里记录了我的学习和生活点滴，希望能与大家分享和交流。
+  card_recent_post:
+    enable: true
+    sort: date
+    limit: 5
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+    sort_order:
+  card_tags:
+    enable: true
+    limit: 40
+    color: false
+    orderby: random
+    order: 1
+    sort_order:
+  card_archives:
+    enable: true
+    type: monthly
+    format: MMMM YYYY
+    order: -1
+    limit: 8
+    sort_order:
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    sort_order:
+
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/blog-lamb.css?v=20260515">
+  bottom:
+    - <script src="/js/blog-lamb.js?v=20260515"></script>
